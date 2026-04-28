@@ -1,3 +1,4 @@
+// TODO: ensure the system prompt is dynamic across the app
 import type { Metadata } from "next";
 import { Geist, Geist_Mono } from "next/font/google";
 import "./globals.css";
